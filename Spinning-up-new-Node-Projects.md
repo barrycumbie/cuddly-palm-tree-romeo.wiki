@@ -18,6 +18,8 @@ vsCode ... CLI ... `cd` to working directory (fun fact! mine is `Desktop/repos/`
 
 since this is our initial dump of code, I'm working in the `main` branch. 
 
+Gosh, this really should be iss1 on all my repos: iss1 = spin up node
+
 after this, for the rest of my life Ima be in issue branches: `iss1` `iss2` ...`issN` 
 
 ## initialize your Node.js project
