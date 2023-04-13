@@ -14,6 +14,12 @@ vsCode ... CLI ... `cd` to working directory (fun fact! mine is `Desktop/repos/`
 
 `cd` to newly created dir ... `cd cuddly-palm-tree-romeo` ... then let's get rolling!
 
+## ⚠️about our git process here  
+
+since this is our initial dump of code, I'm working in the `main` branch. 
+
+after this, for the rest of my life Ima be in issue branches: `iss1` `iss2` ...`issN` 
+
 ## initialize your Node.js project
 
 we got Node.js? `node -v` (if not, go to Nodejs.org & install it, yo! ... restart your vsCode then try again)
@@ -24,6 +30,31 @@ install the usual suspects (Casablanca reference)
 
 `npm i express` `npm i nodemon` `npm i body-parser` `npm i mongo` (or is it `mongodb`? I did both, prob. should learn that) `npm i ejs`
 
+
+## get express going.
+
+I tend to grab the default from `npm.js` => https://www.npmjs.com/package/express
+
+`touch app.js` => 
+
+```js
+const express = require('express')
+const app = express()
+
+app.get('/', function (req, res) {
+  res.send('Hello World')
+})
+
+app.listen(3000)
+```
+
+## Now I test!
+
+`node app.js` then ==> http://localhost:3000
+
+we see the "Hello World"? 
+
+bet
 
 
 
