@@ -56,6 +56,12 @@ we see the "Hello World"?
 
 bet
 
+back to bash, I kill my process `ctrl`+`c`
+
+## now I git 🖖🏼 and then 💥 
+
+moving on to issue 1️⃣ 
+
 
 
 
